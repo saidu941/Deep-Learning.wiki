@@ -37,3 +37,15 @@ Convoluted Neural Networks
 
 
 
+### Dataset
+![Running the file](https://github.com/saidu941/Deep-Learning/blob/master/Text%20Classification%20using%20CNN/Documentation/Screen%20Shot%202017-11-27%20at%202.09.31%20PM.png)
+
+
+### Executing the file
+![Running the file](https://github.com/saidu941/Deep-Learning/blob/master/Text%20Classification%20using%20CNN/Documentation/Screen%20Shot%202017-11-27%20at%202.20.39%20PM.png)
+
+
+### Accuracies
+![](https://github.com/saidu941/Deep-Learning/blob/master/Text%20Classification%20using%20CNN/Documentation/Screen%20Shot%202017-11-27%20at%202.08.16%20PM.png)
+
+![](https://github.com/saidu941/Deep-Learning/blob/master/Text%20Classification%20using%20CNN/Documentation/Screen%20Shot%202017-11-27%20at%202.08.25%20PM.png)
